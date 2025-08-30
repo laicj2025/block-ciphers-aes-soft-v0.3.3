@@ -1,6 +1,6 @@
 [workspace]
 members = [
-    "aes/aes-soft",
+    "aes-soft",
     "blowfish",
     "block-modes",
     "des",
